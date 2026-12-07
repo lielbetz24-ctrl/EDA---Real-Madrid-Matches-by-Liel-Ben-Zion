@@ -1,30 +1,31 @@
-Real Madrid La Liga Match Analysis (2000–2025) — Exploratory Data Analysis
+# Real Madrid La Liga Match Analysis (2000–2025) — Exploratory Data Analysis
 
-Project Overview
+# Project Overview
 
-This project presents a comprehensive Exploratory Data Analysis (EDA) of Real Madrid's performance in Spain's top football division (La Liga / SP1) across 25 years (2000–2025). Using the filtered Kaggle dataset Club Football Match Data (2000–2025) (943 Real Madrid matches), the analysis empirically tests three famous football narratives surrounding the club:
-# Link&Source: https://www.kaggle.com/datasets/adamgbor/club-football-match-data-2000-2025
+This project presents a comprehensive Exploratory Data Analysis (EDA) of Real Madrid's performance in Spain's top football division (La Liga / SP1) across 25 years (2000–2025). Using the filtered Kaggle dataset Club Football Match Data (2000–2025) 
+(943 Real Madrid matches), the analysis empirically tests three famous football narratives surrounding the club:
+
 RQ1 — Offensive Efficiency (Conversion Rate): What is the relationship between Real Madrid's shots on target and goals scored, and does shooting conversion efficiency differ between Home and Away matches?
 
 RQ2 — The "Remontada" Comeback Effect: When Real Madrid is trailing or tied at half-time, how often do they turn the match around to win at full-time—and is this comeback rate substantially higher at the Santiago Bernabéu than away from home?
 
 RQ3 — Season Homestretch ("Money-Time"): Do Real Madrid's mean points per match and goal difference improve during the decisive spring months (April–May) compared to the opening stretch of the season (August–October)?
 
-Dataset Description
+# Dataset Description
 
-Source: Kaggle — Club Football Match Data (2000–2025)
+Link&Source: https://www.kaggle.com/datasets/adamgbor/club-football-match-data-2000-2025
 
 Dimensions: Filtered to 943 La Liga (SP1) matches involving Real Madrid (48 raw columns; cleaned to core match columns plus engineered Real Madrid–perspective features).
 
 Subsets: All 943 matches contain complete dates, scores, half-time results, and pre-match Elo ratings; 763 matches (from the 2005/06 season onward) contain complete in-game shot and discipline statistics (has_match_stats == True).
 
-Key Variables:
+# Key Variables:
 
 Raw Core Variables: MatchDate, HomeTeam, AwayTeam, HomeElo, AwayElo, FTHome, FTAway, HTHome, HTAway, HomeTarget, AwayTarget, HomeFouls, AwayFouls, HomeYellow, AwayYellow.
 
 Engineered Variables: RM_Location (Home/Away), RM_Goals, RM_Conceded, RM_GoalDiff, RM_Target, RM_Points (3/1/0), RM_Result (Win/Draw/Loss), RM_HTResult (Leading/Tied/Trailing), Season_Period (Opening, Mid-Season, Money-Time, Off-Season), Opponent_Elo, and has_match_stats.
 
-Tools and Libraries
+# Tools and Libraries
 
 Language & Environment: Python 3, Google Colab (Jupyter Notebook)
 
@@ -32,7 +33,7 @@ Data Manipulation & Numerical Computing: pandas, numpy
 
 Data Visualization: matplotlib, seaborn
 
-Analysis
+# Analysis
 
 The notebook (analysis.ipynb) follows a structured end-to-end EDA workflow:
 
@@ -48,7 +49,7 @@ Manual Statistical Implementation (Section 8): Implemented mean (2.290562), popu
 
 Insights & Decision Making (Section 9): Synthesized key findings, evaluated competing explanations for the surprising "Money-Time" defensive drop, and formulated an actionable workload-management recommendation.
 
-Key Findings
+# Key Findings
 
 Home Attacking Dominance Is Driven by Shot Volume (n = 763):
 Shots on target correlate consistently with goals (Pearson r = 0.567, Spearman $\rho = 0.550$). Real Madrid scores more at Home (2.72 vs. 2.01 goals/match) primarily because of higher shot volume (7.73 vs. 5.96 shots on target/match)—an advantage that holds robustly (+1.62 to +1.80 shots on target) even after removing outliers and across both opponent-strength tiers.
@@ -76,19 +77,19 @@ EDA-Project/
     └── money_time_goal_diff.png
 
 
-How to Run
+# How to Run
 
 Open the Notebook in Google Colab:
 
 Upload analysis.ipynb to Google Colab (or open it directly from GitHub via File → Open notebook → GitHub).
 
-Load the Dataset:
+# Load the Dataset:
 
 If data/dataset.csv is included in the repository, upload it to your Colab session (or mount Google Drive and update the file path in Cell 1).
 
 Alternatively, download the source file (Matches.csv) directly from Kaggle: Club Football Match Data (2000–2025), upload it to Colab, and run the filtering cell (Division == 'SP1' and Real Madrid as Home or Away team).
 
-Dependencies:
+# Dependencies:
 
 All required libraries (pandas, numpy, matplotlib, seaborn) come pre-installed in Google Colab—no extra pip install commands are needed.
 
@@ -97,11 +98,11 @@ For local Jupyter execution, install them via:
 pip install pandas numpy matplotlib seaborn
 
 
-Run All Cells:
+# Run All Cells:
 
 Click Runtime → Restart session and run all to reproduce all tables, figures, robustness checks, and manual statistics cleanly from top to bottom.
 
-Limitations
+# Limitations
 
 Missing Historical Data: The entire 2006/07 La Liga season is absent from the source Kaggle dataset (identified via a 466-day gap between 2006-05-16 and 2007-08-25), and in-game shot/discipline statistics are unavailable prior to 2005/06 (180 matches), restricting RQ1 and Section 7 to n = 763.
 
