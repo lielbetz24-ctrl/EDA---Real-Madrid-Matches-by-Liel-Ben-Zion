@@ -65,6 +65,7 @@ Contrary to expectations, Money-Time (Apr–May) (n = 206) is Real Madrid's weak
 
 # Highlight Visualizations
 ![Second-Half Comeback Analysis (Home vs. Away)](figures/comeback_analysis.png)
+<img width="1488" height="571" alt="image" src="https://github.com/user-attachments/assets/4b00133e-50dc-4317-b649-3a8548ec2496" />
 
 ![Goal Difference Across Season Periods](figures/money_time_goal_diff.png)
 
