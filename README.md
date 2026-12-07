@@ -48,4 +48,48 @@ The notebook (`EDA_Liel_Ben_Zion.ipynb`) follows a structured end-to-end EDA wor
 1. **Home Attacking Dominance Is Driven by Shot Volume (`n = 763`):**
    Shots on target correlate consistently with goals (`Pearson r = 0.567`, `Spearman ρ = 0.550`). Real Madrid scores more at Home (**`2.72`** vs. **`2.01`** goals/match) primarily because of higher shot volume (**`7.73`** vs. **`5.96`** shots on target/match)—an advantage that holds robustly (**`+1.62` to `+1.80`** shots on target) even after removing outliers and across both opponent-strength tiers.
 2. **Conversion Efficiency Reverses Against Strong Opponents (`n = 763`):**
-   Overall conversion rates appeared similar (**`35.21%`** Home vs. **`33
+   Overall conversion rates appeared similar (**`35.21%`** Home vs. **`33.70%`** Away), but stratifying by median `Opponent_Elo` (`1701.4`) revealed opposing effects: against weaker teams (`< median`), Home efficiency is higher (**`37.28%`** vs. **`32.67%`**, `+4.61` pp), whereas against stronger teams (`>= median`), **Away efficiency exceeds Home** (**`34.86%`** vs. **`32.80%`**, `-2.06` pp).
+3. **The *"Remontada"* Effect Is Overwhelmingly a Home Phenomenon (`n = 943`):**
+   When trailing at half-time (`n = 147`), Real Madrid turns the game into a win **`35.85%`** of the time at Home (`n = 53`) vs. only **`14.89%`** Away (`n = 94`)—a **`2.4×`** higher comeback win rate (`+20.96` pp)—and avoids defeat in **`58.49%`** of Home deficits vs. **`34.04%`** Away. From tied half-time states (`n = 351`), they win **`62.73%`** at Home vs. **`49.47%`** Away, while protecting **`91.91%`** of half-time leads (`409 / 445`).
+4. **Surprising Finding — The *"Money-Time"* Dip Is Defensive, Not Offensive (`n = 943`):**
+   Contrary to expectations, **`Money-Time (Apr–May)`** (`n = 206`) is Real Madrid's weakest regular-season stretch in both points (**`2.092`** vs. `2.202` in `Opening` and `2.226` in `Mid-Season`) and Goal Difference (**`+1.14`** vs. `+1.36` and `+1.34`). Scoring actually peaks in April–May (**`2.32`** goals/match), but goals conceded surge by **`+25.5%`** (**`1.18`** vs. `0.94` in both earlier periods).
+
+### Highlight Visualizations
+
+**Goal Difference Across Season Periods (`Money-Time` Defensive Dip):**
+<img width="1488" height="571" alt="money_time_goal_diff" src="[https://github.com/user-attachments/assets/670e1109-3647-4675-86a2-c8e5ad3bed27](https://github.com/user-attachments/assets/670e1109-3647-4675-86a2-c8e5ad3bed27)" />
+
+**Second-Half Comeback Analysis (Home vs. Away):**
+<img width="1478" height="571" alt="comeback_analysis" src="[https://github.com/user-attachments/assets/563ee7e3-70e5-48ff-9267-1e0cc454ead4](https://github.com/user-attachments/assets/563ee7e3-70e5-48ff-9267-1e0cc454ead4)" />
+
+---
+
+## Repository Structure
+
+```text
+EDA---Real-Madrid-Matches-by-Liel-Ben-Zion/
+├── README.md
+├── EDA_Liel_Ben_Zion.ipynb
+└── figures/
+    ├── comeback_analysis.png
+    └── money_time_goal_diff.png
+
+# How to Run
+1. Open the Notebook in Google Colab:
+Upload EDA_Liel_Ben_Zion.ipynb to Google Colab (or open it directly from GitHub via File → Open notebook → GitHub).
+
+2. Download and Load the Dataset:
+Download the source file (Matches.csv) from Kaggle: Club Football Match Data (2000–2025), upload it to your Colab session (or mount Google Drive), and run the filtering cell (Division == 'SP1' and Real Madrid as Home or Away team).
+
+3. Dependencies:
+All required libraries (pandas, numpy, matplotlib, seaborn) come pre-installed in Google Colab—no extra pip install commands are needed. For local Jupyter execution, install them via:
+pip install pandas numpy matplotlib seaborn
+4. Run All Cells:
+Click Runtime → Restart session and run all to reproduce all tables, figures, robustness checks, and manual statistics cleanly from top to bottom.
+
+# Limitations
+Missing Historical Data: The entire 2006/07 La Liga season is absent from the source Kaggle dataset (identified via a 466-day gap between 2006-05-16 and 2007-08-25), and in-game shot/discipline statistics are unavailable prior to 2005/06 (180 matches), restricting RQ1 and Section 7 to n = 763.
+
+Lack of Event-Level & Contextual Granularity: The dataset records only match-level and half-time totals—without goal timestamps (preventing analysis of final-10-minute comebacks), shot quality (Expected Goals / xG), lineup rotations, live league standings, or Champions League fixture congestion.
+
+Observational Scope (No Causality): All findings represent historical associations across 25 years of changing managers, squads, and tactical eras rather than proven causal effects, and cannot alone distinguish between competing explanations (such as fatigue vs. end-of-season dead rubbers) for the April–May defensive dip.
