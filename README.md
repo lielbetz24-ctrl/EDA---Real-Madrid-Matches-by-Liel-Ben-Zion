@@ -63,9 +63,12 @@ When trailing at half-time (n = 147), Real Madrid turns the game into a win 35.8
 Surprising Finding — The "Money-Time" Dip Is Defensive, Not Offensive (n = 943):
 Contrary to expectations, Money-Time (Apr–May) (n = 206) is Real Madrid's weakest regular-season stretch in both points (2.092 vs. 2.202 in Opening and 2.226 in Mid-Season) and Goal Difference (+1.14 vs. +1.36 and +1.34). Scoring actually peaks in April–May (2.32 goals/match), but goals conceded surge by +25.5% (1.18 vs. 0.94 in both earlier periods).
 
-Highlight Visualizations
+# Highlight Visualizations
+![Second-Half Comeback Analysis (Home vs. Away)](figures/comeback_analysis.png)
 
-Repository Structure
+![Goal Difference Across Season Periods](figures/money_time_goal_diff.png)
+
+# Repository Structure
 
 EDA---Real-Madrid-Matches-by-Liel-Ben-Zion
 ├── README.md
