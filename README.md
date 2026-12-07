@@ -57,11 +57,12 @@ The notebook (`EDA_Liel_Ben_Zion.ipynb`) follows a structured end-to-end EDA wor
 ### Highlight Visualizations
 
 **Goal Difference Across Season Periods (`Money-Time` Defensive Dip):**
-<img width="1488" height="571" alt="money_time_goal_diff" src="[https://github.com/user-attachments/assets/670e1109-3647-4675-86a2-c8e5ad3bed27](https://github.com/user-attachments/assets/670e1109-3647-4675-86a2-c8e5ad3bed27)" />
+<img width="1488" height="571" alt="money_time_goal_diff" src="https://github.com/user-attachments/assets/b514b584-c2be-4866-aad6-5374e1e393cb" />
+
 
 **Second-Half Comeback Analysis (Home vs. Away):**
-<img width="1488" height="571" alt="money_time_goal_diff" src="https://github.com/user-attachments/assets/17d4ebc0-232a-40d9-bd8d-0fd537e6b6a1" />
 
+<img width="1478" height="571" alt="comeback_analysis" src="https://github.com/user-attachments/assets/0d4d15b1-80a9-42bd-9ea1-c96fce515f1b" />
 
 ---
 
