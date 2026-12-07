@@ -35,7 +35,7 @@ Data Visualization: matplotlib, seaborn
 
 # Analysis
 
-The notebook (analysis.ipynb) follows a structured end-to-end EDA workflow:
+The notebook (EDA_Liel_Ben_Zion.ipynb) follows a structured end-to-end EDA workflow:
 
 Data Quality & Cleaning (Section 4): Inspected missingness mechanisms (confirming historical structural missingness consistent with MAR), removed irrelevant betting/odds and zero-variance (Division) columns, verified zero duplicates or impossible scores, preserved pre-2005/06 matches via a has_match_stats flag instead of imputing, and identified a missing season (2006/07).
 
@@ -79,11 +79,7 @@ EDA---Real-Madrid-Matches-by-Liel-Ben-Zion
 
 Open the Notebook in Google Colab:
 
-Upload analysis.ipynb to Google Colab (or open it directly from GitHub via File → Open notebook → GitHub).
-
-# Load the Dataset:
-
-If data/dataset.csv is included in the repository, upload it to your Colab session (or mount Google Drive and update the file path in Cell 1).
+Upload EDA_Liel_Ben_Zion.ipynb to Google Colab (or open it directly from GitHub via File → Open notebook → GitHub).
 
 Alternatively, download the source file (Matches.csv) directly from Kaggle: Club Football Match Data (2000–2025), upload it to Colab, and run the filtering cell (Division == 'SP1' and Real Madrid as Home or Away team).
 
