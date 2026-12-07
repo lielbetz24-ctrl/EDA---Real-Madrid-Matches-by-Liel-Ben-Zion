@@ -67,11 +67,9 @@ Highlight Visualizations
 
 Repository Structure
 
-EDA-Project/
+EDA---Real-Madrid-Matches-by-Liel-Ben-Zion
 ├── README.md
-├── analysis.ipynb
-├── data/
-│   └── dataset.csv              # Or downloaded directly from Kaggle (see How to Run)
+├── EDA_Liel_Ben_Zion.ipynb
 └── figures/
     ├── comeback_analysis.png
     └── money_time_goal_diff.png
