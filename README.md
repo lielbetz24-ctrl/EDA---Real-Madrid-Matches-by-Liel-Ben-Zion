@@ -68,7 +68,6 @@ The notebook (`EDA_Liel_Ben_Zion.ipynb`) follows a structured end-to-end EDA wor
 
 ## Repository Structure
 
-```text
 EDA---Real-Madrid-Matches-by-Liel-Ben-Zion/
 ├── README.md
 ├── EDA_Liel_Ben_Zion.ipynb
@@ -76,7 +75,7 @@ EDA---Real-Madrid-Matches-by-Liel-Ben-Zion/
     ├── comeback_analysis.png
     └── money_time_goal_diff.png
 
-# How to Run
+## How to Run
 1. Open the Notebook in Google Colab:
 Upload EDA_Liel_Ben_Zion.ipynb to Google Colab (or open it directly from GitHub via File → Open notebook → GitHub).
 
@@ -89,7 +88,7 @@ pip install pandas numpy matplotlib seaborn
 4. Run All Cells:
 Click Runtime → Restart session and run all to reproduce all tables, figures, robustness checks, and manual statistics cleanly from top to bottom.
 
-# Limitations
+## Limitations
 Missing Historical Data: The entire 2006/07 La Liga season is absent from the source Kaggle dataset (identified via a 466-day gap between 2006-05-16 and 2007-08-25), and in-game shot/discipline statistics are unavailable prior to 2005/06 (180 matches), restricting RQ1 and Section 7 to n = 763.
 
 Lack of Event-Level & Contextual Granularity: The dataset records only match-level and half-time totals—without goal timestamps (preventing analysis of final-10-minute comebacks), shot quality (Expected Goals / xG), lineup rotations, live league standings, or Champions League fixture congestion.
